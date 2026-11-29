@@ -1,0 +1,44 @@
+{
+  "aplicacion": "SATURA",
+  "version": 2,
+  "nombre": "laminado",
+  "descripcion": "Laminado [0/90_2/0] de una lámina UD de 0,3 mm en la placa por defecto",
+  "cambios": {
+    "LAMINADO": [
+      {
+        "LAMINA": {
+          "nombre": "UD ejemplo",
+          "PHI": 0.45,
+          "K11": 1.2e-10,
+          "K22": 1.5e-11,
+          "ESPESOR": 0.0003
+        },
+        "THETA": 0.0,
+        "N": 1
+      },
+      {
+        "LAMINA": {
+          "nombre": "UD ejemplo",
+          "PHI": 0.45,
+          "K11": 1.2e-10,
+          "K22": 1.5e-11,
+          "ESPESOR": 0.0003
+        },
+        "THETA": 90.0,
+        "N": 2
+      },
+      {
+        "LAMINA": {
+          "nombre": "UD ejemplo",
+          "PHI": 0.45,
+          "K11": 1.2e-10,
+          "K22": 1.5e-11,
+          "ESPESOR": 0.0003
+        },
+        "THETA": 0.0,
+        "N": 1
+      }
+    ]
+  },
+  "temperatura": null
+}
