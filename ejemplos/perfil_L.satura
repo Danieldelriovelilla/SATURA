@@ -1,0 +1,22 @@
+{
+  "aplicacion": "SATURA",
+  "version": 2,
+  "nombre": "perfil_L",
+  "descripcion": "Perfil en L 3D tipo lamina (base 150, ala 100, radio 10, ancho 200 mm); la resina sube por el ala contra la gravedad (modo delta).",
+  "cambios": {
+    "DIRECCION_FIBRA_REF": [0.0, 1.0, 0.0],
+    "G_VEC": [0.0, 0.0, -9.81],
+    "MALLADOR": "gmsh",
+    "PUNTO_ENTRADA": [0.15, 0.1, 0.0],
+    "R_INY": 0.005,
+    "SUPERFICIE": {
+      "tipo": "perfil_L",
+      "BASE": 0.15,
+      "ALA": 0.1,
+      "RADIO": 0.01,
+      "ANCHO": 0.2
+    },
+    "TAMANO_ELEMENTO": 0.006
+  },
+  "temperatura": null
+}

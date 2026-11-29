@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use SATURA, please cite it using these metadata."
+type: software
+title: "SATURA"
+authors:
+  - family-names: "del Río Velilla"
+    given-names: "Daniel"
+    affiliation: "ETSIAE, Universidad Politécnica de Madrid"
+version: 0.9.0
+date-released: 2026-11-29
+url: "https://github.com/Danieldelriovelilla/SATURA"
+license: PolyForm-Noncommercial-1.0.0
