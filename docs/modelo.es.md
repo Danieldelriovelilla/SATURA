@@ -26,7 +26,7 @@ $$\mathbf{K}=\mathbf{R}(\theta)\begin{bmatrix}K_{11}&0\\\\0&K_{22}\end{bmatrix}\
 
 $$\frac{d\alpha}{dt}=\left(A_1e^{-E_1/T}+A_2e^{-E_2/T}\alpha^m\right)(1-\alpha)^n$$
 
-$$\eta=B\,e^{T_b/T}\left(\frac{\alpha_g}{\alpha_g-\alpha}\right)^{c_1+c_2\alpha}$$
+$$\eta=B e^{T_b/T}\left(\frac{\alpha_g}{\alpha_g-\alpha}\right)^{c_1+c_2\alpha}$$
 
 $E_1$, $E_2$ y $T_b$ están en K; $A_1$ y $A_2$, en 1/s; y $B$, en Pa·s. $m$, $n$, $c_1$ y $c_2$ no tienen dimensiones, y $\alpha_g$ es el grado de curado en el punto de gel. La integración empieza con un grado de curado pequeño y positivo. Por defecto, el flujo transporta la edad y el curado de la resina (esquema upwind). También se puede usar una edad uniforme o una resina de viscosidad constante.
 

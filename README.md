@@ -79,7 +79,7 @@ The front is tracked with a finite element/control volume (FE/CV) method, the sa
 
 $$\frac{d\alpha}{dt}=\left(A_1e^{-E_1/T}+A_2e^{-E_2/T}\alpha^m\right)(1-\alpha)^n$$
 
-$$\eta=B\,e^{T_b/T}\left(\frac{\alpha_g}{\alpha_g-\alpha}\right)^{c_1+c_2\alpha}$$
+$$\eta=B e^{T_b/T}\left(\frac{\alpha_g}{\alpha_g-\alpha}\right)^{c_1+c_2\alpha}$$
 
 Laminates are homogenised through their thickness:
 

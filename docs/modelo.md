@@ -26,7 +26,7 @@ $$\mathbf{K}=\mathbf{R}(\theta)\begin{bmatrix}K_{11}&0\\\\0&K_{22}\end{bmatrix}\
 
 $$\frac{d\alpha}{dt}=\left(A_1e^{-E_1/T}+A_2e^{-E_2/T}\alpha^m\right)(1-\alpha)^n$$
 
-$$\eta=B\,e^{T_b/T}\left(\frac{\alpha_g}{\alpha_g-\alpha}\right)^{c_1+c_2\alpha}$$
+$$\eta=B e^{T_b/T}\left(\frac{\alpha_g}{\alpha_g-\alpha}\right)^{c_1+c_2\alpha}$$
 
 Here $E_1$, $E_2$ and $T_b$ are in K, $A_1$ and $A_2$ in 1/s, and $B$ in Pa·s. $m$, $n$, $c_1$ and $c_2$ are dimensionless, and $\alpha_g$ is the degree of cure at the gel point. Integration starts from a small positive degree of cure. By default, resin age and cure are carried by the flow (upwind scheme). A uniform resin age and a constant-viscosity resin are also available.
 
