@@ -4,6 +4,10 @@
 
 Esta guía usa el perfil en L. Sigue las pestañas de izquierda a derecha.
 
+## Antes de empezar
+
+Para mallar hace falta [Gmsh](https://gmsh.info/), un programa aparte. Descárgalo, descomprímelo y elige `gmsh.exe` en **Ayuda › Configurar Gmsh…**.
+
 ## 1. Abrir el caso
 
 Abre **Archivo › Ejemplos › perfil_L**. Para conservar los cambios y los resultados, guarda antes tu propia copia con **Archivo › Guardar como…**. Cuando el caso está guardado, sus resultados se guardan a su lado en un fichero `.npz`.

@@ -4,6 +4,10 @@
 
 This guide uses the L-shaped profile. The interface is in Spanish, so menu and button names are given as they appear on screen. Follow the tabs from left to right.
 
+## Before you start
+
+Meshing requires [Gmsh](https://gmsh.info/), a separate program. Download it, extract it and choose `gmsh.exe` in **Ayuda › Configurar Gmsh…**.
+
 ## 1. Open the case
 
 Open **Archivo › Ejemplos › perfil_L**. To keep your changes and results, first save your own copy with **Archivo › Guardar como…**. Once a case has been saved, its results are stored next to it in an `.npz` file.

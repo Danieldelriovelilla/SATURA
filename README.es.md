@@ -3,7 +3,7 @@
 <p align="center"><b>Simulación del llenado por infusión de preformas de material compuesto</b></p>
 
 <p align="center">
-  <a href="https://github.com/Danieldelriovelilla/SATURA/releases/latest"><img src="https://img.shields.io/badge/release-v0.9.0-0b6e8f" alt="Última versión"></a>
+  <a href="https://github.com/Danieldelriovelilla/SATURA/releases/latest"><img src="https://img.shields.io/badge/release-v0.9.1-0b6e8f" alt="Última versión"></a>
   <img src="https://img.shields.io/badge/Windows-10%2F11%2064--bit-0078d4" alt="Windows 10/11 de 64 bits">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-orange" alt="PolyForm Noncommercial 1.0.0"></a>
 </p>
@@ -53,7 +53,11 @@ SATURA simula el llenado por infusión de resina líquida (RLI/VARI) de piezas d
 
 1. Descarga el zip para Windows de [la última versión](https://github.com/Danieldelriovelilla/SATURA/releases/latest).
 2. Descomprímelo entero.
-3. Ejecuta `SATURA.exe` sin separarlo de la carpeta `_internal`.
+3. Descarga Gmsh para Windows de [gmsh.info](https://gmsh.info/) y descomprímelo.
+4. Ejecuta `SATURA.exe` sin separarlo de la carpeta `_internal`.
+5. En **Ayuda › Configurar Gmsh…**, elige `gmsh.exe`. Solo hay que hacerlo una vez.
+
+Gmsh es un programa gratuito e independiente, con licencia GPL. No se incluye con SATURA, que lo ejecuta para generar las mallas. Sin Gmsh, solo se pueden mallar placas rectangulares (malla estructurada) o importar ficheros `.msh`.
 
 No necesita Python ni instalación. El ejecutable no tiene certificado digital, así que Windows SmartScreen o el antivirus pueden mostrar un aviso. Si lo has descargado de esta página, elige **Más información → Ejecutar de todas formas** en SmartScreen.
 
