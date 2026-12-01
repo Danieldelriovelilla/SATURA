@@ -3,7 +3,7 @@
 <p align="center"><b>Resin infusion filling simulation for composite preforms</b></p>
 
 <p align="center">
-  <a href="https://github.com/Danieldelriovelilla/SATURA/releases/latest"><img src="https://img.shields.io/badge/release-v0.9.1-0b6e8f" alt="Latest release"></a>
+  <a href="https://github.com/Danieldelriovelilla/SATURA/releases/latest"><img src="https://img.shields.io/badge/release-v0.10.0-0b6e8f" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/Windows-10%2F11%2064--bit-0078d4" alt="Windows 10/11 64-bit">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-orange" alt="PolyForm Noncommercial 1.0.0"></a>
 </p>
@@ -14,7 +14,7 @@
 
 ## What is SATURA?
 
-SATURA simulates the filling of flat and 3D shell-like composite parts by liquid resin infusion (RLI/VARI). It predicts filling time, dry zones and trapped air, and recommends vent locations. Cure kinetics and viscosity are coupled to the flow during filling. It is intended for process design and teaching. **The user interface is in Spanish.**
+SATURA simulates the filling of flat and 3D shell-like composite parts by liquid resin infusion (RLI/VARI). It predicts filling time, dry zones and trapped air, and recommends vacuum point locations. Cure kinetics and viscosity are coupled to the flow during filling. It is intended for process design and teaching. **The user interface is in Spanish.**
 
 ## Features
 
@@ -28,15 +28,15 @@ SATURA simulates the filling of flat and 3D shell-like composite parts by liquid
 - Your own ply database
 
 **⚙️ Process**
-- Point or line inlets, and vents
+- Point or line inlets, and vacuum points
 - Race-tracking and flow runners
-- Prescribed ΔP, or injection and vacuum pressures
+- Injection and vacuum pressures, filling with or without vacuum points
 - Uniform or linearly varying temperature
 - Gravity
 
 **📊 Results**
 - Filling time, pressure, conversion and viscosity
-- Trapped air and recommended vents
+- Trapped air and recommended vacuum points
 - Live view of the filling
 - Comparison between simulations and parametric sweeps
 
@@ -46,7 +46,7 @@ SATURA simulates the filling of flat and 3D shell-like composite parts by liquid
 
 | | |
 |---|---|
-| ![Inlet and vents](assets/capturas/preparacion.png)<br>Mesh, inlet and vents | ![Laminate](assets/capturas/laminado.png)<br>Laminate editor and equivalent properties |
+| ![Inlet and vacuum points](assets/capturas/preparacion.png)<br>Mesh, inlet and vacuum points | ![Laminate](assets/capturas/laminado.png)<br>Laminate editor and equivalent properties |
 | ![Results](assets/capturas/resultados.png)<br>Filling time and last point to fill | ![Parametric sweep](assets/capturas/comparacion.png)<br>Temperature sweep |
 
 ## Download and installation
@@ -67,7 +67,7 @@ Python is not needed, and there is nothing to install. The executable is not dig
 
 1. Open **Archivo › Ejemplos › perfil_L**.
 2. Review **Geometría**, **Material** and **Zonas**.
-3. In **Malla**, click **Mallar**. Then check **Entrada y venteos**.
+3. In **Malla**, click **Mallar**. Then check **Entrada y puntos de vacío**.
 4. In **Proceso**, click **▶ Simular**.
 5. Explore the fields and charts in **Resultados**.
 

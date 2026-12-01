@@ -3,7 +3,7 @@
 <p align="center"><b>Simulación del llenado por infusión de preformas de material compuesto</b></p>
 
 <p align="center">
-  <a href="https://github.com/Danieldelriovelilla/SATURA/releases/latest"><img src="https://img.shields.io/badge/release-v0.9.1-0b6e8f" alt="Última versión"></a>
+  <a href="https://github.com/Danieldelriovelilla/SATURA/releases/latest"><img src="https://img.shields.io/badge/release-v0.10.0-0b6e8f" alt="Última versión"></a>
   <img src="https://img.shields.io/badge/Windows-10%2F11%2064--bit-0078d4" alt="Windows 10/11 de 64 bits">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-orange" alt="PolyForm Noncommercial 1.0.0"></a>
 </p>
@@ -14,7 +14,7 @@
 
 ## ¿Qué es SATURA?
 
-SATURA simula el llenado por infusión de resina líquida (RLI/VARI) de piezas de material compuesto, planas o 3D tipo lámina. Predice el tiempo de llenado, las zonas secas y el aire atrapado, y recomienda dónde poner los venteos. La cinética de curado y la viscosidad se acoplan al flujo durante el llenado. Está pensado para el diseño de procesos y la docencia. **La interfaz está en español.**
+SATURA simula el llenado por infusión de resina líquida (RLI/VARI) de piezas de material compuesto, planas o 3D tipo lámina. Predice el tiempo de llenado, las zonas secas y el aire atrapado, y recomienda dónde poner los puntos de vacío. La cinética de curado y la viscosidad se acoplan al flujo durante el llenado. Está pensado para el diseño de procesos y la docencia. **La interfaz está en español.**
 
 ## Funcionalidades
 
@@ -28,15 +28,15 @@ SATURA simula el llenado por infusión de resina líquida (RLI/VARI) de piezas d
 - Base de láminas propia
 
 **⚙️ Proceso**
-- Entradas puntuales o lineales y venteos
+- Entradas puntuales o lineales y puntos de vacío
 - Race-tracking y flow runners
-- ΔP impuesta, o presiones de inyección y vacío
+- Presiones de inyección y vacío, con llenado con o sin puntos de vacío
 - Temperatura uniforme o con variación lineal
 - Gravedad
 
 **📊 Resultados**
 - Tiempo de llenado, presión, conversión y viscosidad
-- Aire atrapado y venteos recomendados
+- Aire atrapado y puntos de vacío recomendados
 - Llenado en vivo
 - Comparación entre simulaciones y barridos paramétricos
 
@@ -46,7 +46,7 @@ SATURA simula el llenado por infusión de resina líquida (RLI/VARI) de piezas d
 
 | | |
 |---|---|
-| ![Entrada y venteos](assets/capturas/preparacion.png)<br>Malla, entrada y venteos | ![Laminado](assets/capturas/laminado.png)<br>Editor de laminado y propiedades equivalentes |
+| ![Entrada y puntos de vacío](assets/capturas/preparacion.png)<br>Malla, entrada y puntos de vacío | ![Laminado](assets/capturas/laminado.png)<br>Editor de laminado y propiedades equivalentes |
 | ![Resultados](assets/capturas/resultados.png)<br>Tiempo de llenado y último punto en llenarse | ![Estudio paramétrico](assets/capturas/comparacion.png)<br>Barrido de temperatura |
 
 ## Descarga e instalación
@@ -67,7 +67,7 @@ No necesita Python ni instalación. El ejecutable no tiene certificado digital, 
 
 1. Abre **Archivo › Ejemplos › perfil_L**.
 2. Revisa **Geometría**, **Material** y **Zonas**.
-3. En **Malla**, pulsa **Mallar**. Después, revisa **Entrada y venteos**.
+3. En **Malla**, pulsa **Mallar**. Después, revisa **Entrada y puntos de vacío**.
 4. En **Proceso**, pulsa **▶ Simular**.
 5. Consulta los campos y las gráficas en **Resultados**.
 

@@ -7,7 +7,7 @@ Un caso es un fichero JSON en UTF-8. Esta página describe los campos que define
 ```json
 {
   "aplicacion": "SATURA",
-  "version": 2,
+  "version": 4,
   "nombre": "mi_caso",
   "descripcion": "Placa a 40 °C",
   "cambios": {"LX": 0.3, "LY": 0.2, "T_RESINA": 40.0},
@@ -17,19 +17,35 @@ Un caso es un fichero JSON en UTF-8. Esta página describe los campos que define
 
 `version` es la versión del formato, no la del programa. `cambios` solo contiene los valores distintos de los de por defecto. Las unidades son del SI, salvo los ángulos (grados) y las temperaturas (°C).
 
+La versión 3 elimina `DELTA_P`: ΔP es siempre `P_INY_ABS − P_VAC_ABS`. Al abrir un caso anterior sin puntos de vacío, su `DELTA_P` se convierte en la `P_INY_ABS` equivalente.
+
+La versión 4 cambia el nombre de `PUNTOS_VENTEO` a `PUNTOS_VACIO` y el del modo `"venteo"` a `"vacio"`. Los casos anteriores se convierten al abrirlos.
+
 ## Parámetros de `cambios`
 
 | Grupo | Parámetros |
 |---|---|
-| Geometría | `LX`, `LY`, `ESPESOR`, `CONTORNO`, `AGUJEROS`, `SUPERFICIE` |
+| Geometría | `LX`, `LY`, `CONTORNO`, `AGUJEROS`, `SUPERFICIE` |
 | Malla | `MALLADOR` (`"gmsh"` o `"estructurada"`), `TAMANO_ELEMENTO`, `ELEMENTOS_POR_VUELTA`, `NX`, `NY`, `MALLA_GMSH` |
-| Preforma | `GRUPO`, `PREFORMAS`, `LAMINADO`, `DIRECCION_FIBRA_REF` |
+| Preforma | `GRUPO`, `PREFORMAS`, `ESPESOR`, `LAMINADO`, `DIRECCION_FIBRA_REF` |
 | Resina | `CINETICA_ACTIVA`, `ETA_CONST`, `RHO_RESINA`, `ETA_LIMITE`, `ALPHA_GEL` |
-| Entrada y venteos | `TIPO_ENTRADA` (`"punto"` o `"linea"`), `PUNTO_ENTRADA`, `LINEA_ENTRADA`, `R_INY`, `PUNTOS_VENTEO` |
+| Entrada y puntos de vacío | `TIPO_ENTRADA` (`"punto"` o `"linea"`), `PUNTO_ENTRADA`, `LINEA_ENTRADA`, `R_INY`, `PUNTOS_VACIO` |
 | Zonas | `RACE_TRACKING`, `ANCHO_RACE`, `PROP_RACE`, `RUNNER`, `ANCHO_RUNNER`, `PROP_RUNNER`, `RUNNER_TRAZADO` |
-| Proceso | `MODO_PRESION` (`"delta"` o `"venteo"`), `DELTA_P`, `P_INY_ABS`, `P_VAC_ABS`, `T_RESINA`, `VISCOSIDAD` (`"transportada"` o `"uniforme"`), `G_VEC`, `T_MAX` |
+| Proceso | `P_INY_ABS`, `P_VAC_ABS`, `MODO_PRESION` (`"delta"`: sin puntos de vacío; `"vacio"`: con puntos de vacío), `T_RESINA`, `VISCOSIDAD` (`"transportada"` o `"uniforme"`), `G_VEC`, `T_MAX` |
 
 Los puntos son listas `[x, y]` o, en piezas 3D, `[x, y, z]`.
+
+## Malla
+
+Si la pieza está mallada al guardar, `malla` contiene la malla exacta. Es un bloque comprimido que no se edita a mano. Si cambias a mano un parámetro que afecta a la malla, SATURA la descarta al abrir el caso y hay que volver a mallar. También puedes borrar el campo `malla`.
+
+## Resultados
+
+Si hay resultados al guardar, van en `resultado`: un fichero `.npz` de NumPy, comprimido y codificado en base64. Si no corresponden a los parámetros o a la malla del caso, no se cargan y hay que volver a simular.
+
+`ficheros` contiene el `.stp` o el `.msh` importado: cada nombre, con su contenido comprimido (zlib) en base64. `SUPERFICIE.FICHERO` o `MALLA_GMSH` indica ese nombre y, si está en `ficheros`, no se lee ningún fichero de la carpeta. Para editar a mano un caso y usar otro fichero, pon su ruta con un nombre que no esté en `ficheros`.
+
+`estudio` contiene el último estudio paramétrico: `parametro`, `valores` (SI), `base` (el caso con el que se hizo) y `resultados` (uno por valor, en el mismo formato que `resultado`).
 
 ## Superficies
 
@@ -42,6 +58,10 @@ Los puntos son listas `[x, y]` o, en piezas 3D, `[x, y, z]`.
 ```
 
 Las rutas relativas parten de la carpeta del caso. Guarda el fichero STEP en la misma carpeta que el `.satura`.
+
+## Preformas
+
+Cada preforma de `PREFORMAS` tiene `nombre`, `PHI`, `K11`, `K22` y `THETA`. Puede tener también `ESPESOR` (en metros), que sustituye al `ESPESOR` general cuando `GRUPO` la selecciona.
 
 ## Laminados
 
