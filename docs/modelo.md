@@ -20,7 +20,7 @@ $$\mathbf{K}=\mathbf{R}(\theta)\begin{bmatrix}K_{11}&0\\\\0&K_{22}\end{bmatrix}\
 | α | Degree of cure | – |
 | T | Absolute temperature | K |
 
-**Assumptions:** Newtonian resin, in-plane flow, a rigid preform of constant thickness, a saturated zone behind the front, and a prescribed temperature. Heat transfer and exotherm are not computed. Walls are impermeable. Pressure is prescribed at the inlet. In a vented dry zone, the relative pressure is zero.
+**Assumptions:** Newtonian resin, in-plane flow, a rigid preform of constant thickness, a saturated zone behind the front, and a prescribed temperature. Heat transfer and exotherm are not computed. Walls are impermeable. Pressure is prescribed at the inlet. In a dry zone under vacuum, the relative pressure is zero.
 
 ## Cure and viscosity
 
@@ -39,10 +39,12 @@ Here $E_1$, $E_2$ and $T_b$ are in K, $A_1$ and $A_2$ in 1/s, and $B$ in Pa·s. 
 
 With a point inlet, the filling time is sensitive to the mesh around it, so check convergence by refining that area.
 
-## Pressure modes
+## Pressures and filling modes
 
-- **Delta:** uses a prescribed pressure difference ΔP and an ideally vented mould. It is used to decide where vents are needed: it recommends a vent at the last point to fill in each separate dry zone, ignoring zones too small for the mesh to resolve.
-- **Venteo (vent):** ΔP is the absolute injection pressure minus the absolute vacuum pressure. Each vent closes when the front reaches it. A dry zone with no open vent traps air, which is compressed as an isothermal ideal gas (PV = constant). By default, pockets smaller than one average control volume are ignored.
+In both modes, ΔP is the absolute injection pressure minus the absolute vacuum pressure.
+
+- **Sin puntos de vacío (without vacuum points):** assumes a mould ideally under vacuum. It is used to decide where vacuum points are needed: it recommends a vacuum point at the last point to fill in each separate dry zone, ignoring zones too small for the mesh to resolve.
+- **Con puntos de vacío (with vacuum points):** each vacuum point closes when the front reaches it. A dry zone with no open vacuum point traps air, which is compressed as an isothermal ideal gas (PV = constant). By default, pockets smaller than one average control volume are ignored.
 
 Without gravity, the remaining volume of an air pocket at equilibrium is
 

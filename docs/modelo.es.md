@@ -20,7 +20,7 @@ $$\mathbf{K}=\mathbf{R}(\theta)\begin{bmatrix}K_{11}&0\\\\0&K_{22}\end{bmatrix}\
 | α | Grado de curado | – |
 | T | Temperatura absoluta | K |
 
-**Hipótesis:** resina newtoniana, flujo en el plano, preforma rígida de espesor constante, zona saturada detrás del frente y temperatura impuesta. No se calculan la transferencia de calor ni la exoterma. Las paredes son impermeables. La presión se impone en la entrada. En una zona seca ventilada, la presión relativa es cero.
+**Hipótesis:** resina newtoniana, flujo en el plano, preforma rígida de espesor constante, zona saturada detrás del frente y temperatura impuesta. No se calculan la transferencia de calor ni la exoterma. Las paredes son impermeables. La presión se impone en la entrada. En una zona seca a vacío, la presión relativa es cero.
 
 ## Curado y viscosidad
 
@@ -39,10 +39,12 @@ $E_1$, $E_2$ y $T_b$ están en K; $A_1$ y $A_2$, en 1/s; y $B$, en Pa·s. $m$, $
 
 Con una entrada puntual, el tiempo de llenado depende mucho de la malla a su alrededor. Comprueba la convergencia refinando esa zona.
 
-## Modos de presión
+## Presiones y modos de llenado
 
-- **Delta:** usa una diferencia de presión ΔP impuesta y un molde idealmente ventilado. Sirve para decidir dónde hacen falta venteos: recomienda uno en el último punto en llenarse de cada zona seca separada, sin contar las que son demasiado pequeñas para la malla.
-- **Venteo:** ΔP es la presión absoluta de inyección menos la de vacío. Cada venteo se cierra cuando le llega el frente. Una zona seca sin venteos abiertos atrapa aire, que se comprime como un gas ideal isotermo (PV = constante). Por defecto, no se tienen en cuenta las bolsas menores que un volumen de control medio.
+En los dos modos, ΔP es la presión absoluta de inyección menos la de vacío.
+
+- **Sin puntos de vacío:** considera un molde idealmente a vacío. Sirve para decidir dónde hacen falta puntos de vacío: recomienda uno en el último punto en llenarse de cada zona seca separada, sin contar las que son demasiado pequeñas para la malla.
+- **Con puntos de vacío:** cada punto de vacío se cierra cuando le llega el frente. Una zona seca sin puntos de vacío abiertos atrapa aire, que se comprime como un gas ideal isotermo (PV = constante). Por defecto, no se tienen en cuenta las bolsas menores que un volumen de control medio.
 
 Sin gravedad, el volumen que queda en una bolsa de aire en equilibrio es
 

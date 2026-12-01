@@ -1,12 +1,12 @@
 {
   "aplicacion": "SATURA",
-  "version": 2,
+  "version": 4,
   "nombre": "pieza_03",
-  "descripcion": "Pieza 03 de las prácticas (superficie media en 03.stp). Entrada y venteo provisionales: muévelos en el paso Entrada y venteos.",
+  "descripcion": "Pieza 03 de las prácticas (superficie media en 03.stp). Entrada y punto de vacío provisionales: muévelos en el paso Entrada y puntos de vacío.",
   "cambios": {
     "DIRECCION_FIBRA_REF": [1.0, 0.0, 0.0],
     "ELEMENTOS_POR_VUELTA": 16,
-    "PUNTOS_VENTEO": [
+    "PUNTOS_VACIO": [
       [0.18123, 0.167678, 0.519335]
     ],
     "PUNTO_ENTRADA": [-0.611622, -0.175, 0.129018],
