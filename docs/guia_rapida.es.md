@@ -1,6 +1,6 @@
 # Guía rápida
 
-[English](guia_rapida.md) · [Volver al README](../README.es.md)
+[English](guia_rapida.md) · [Manual completo](manual.es.md) · [Volver al README](../README.es.md)
 
 Esta guía usa el perfil en L. Sigue las pestañas de izquierda a derecha.
 
