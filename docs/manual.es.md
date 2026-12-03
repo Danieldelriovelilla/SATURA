@@ -1,6 +1,6 @@
-# Manual de uso de SATURA para alumnos
+# Manual de uso de SATURA
 
-[Descargar en PDF](manual_SATURA.pdf) · [Guía rápida](guia_rapida.es.md) · [Modelo físico](modelo.es.md) · [Volver al README](../README.es.md)
+[Descargar en PDF](manual_SATURA.pdf) · [Casos de uso paso a paso](casos_de_uso.es.md) · [Guía rápida](guia_rapida.es.md) · [Modelo físico](modelo.es.md) · [Volver al README](../README.es.md)
 
 Este manual explica cómo preparar, simular e interpretar un caso de infusión con SATURA. Si solo quieres probar el programa, empieza por la [guía rápida](guia_rapida.es.md). Si quieres saber qué ecuaciones resuelve, consulta el [modelo físico y numérico](modelo.es.md).
 
@@ -17,7 +17,7 @@ Este manual explica cómo preparar, simular e interpretar un caso de infusión c
 9. [Paso 6: Proceso y simulación](#9-paso-6-proceso-y-simulación)
 10. [Paso 7: Resultados](#10-paso-7-resultados)
 11. [Estudio paramétrico y comparación](#11-estudio-paramétrico-y-comparación)
-12. [Guardar, exportar y entregar](#12-guardar-exportar-y-entregar)
+12. [Guardar y exportar](#12-guardar-y-exportar)
 13. [Flujo de trabajo recomendado](#13-flujo-de-trabajo-recomendado)
 14. [Problemas frecuentes](#14-problemas-frecuentes)
 15. [Glosario](#15-glosario)
@@ -64,7 +64,10 @@ Con cada simulación responderás preguntas como:
 
 ## 3. La ventana del programa
 
-![Ventana de SATURA](../assets/capturas/preparacion.png)
+La Figura 1 muestra la ventana con un perfil en L ya mallado. Tiene cuatro zonas:
+
+![Figura 1: Ventana de SATURA](../assets/capturas/preparacion.png)
+*Figura 1: Ventana de SATURA en el paso Entrada y puntos de vacío, con un perfil en L mallado*
 
 - **Pestañas de pasos** (arriba): Geometría, Material, Zonas, Malla, Entrada y puntos de vacío, Proceso, Resultados, Estudio paramétrico y Comparar. **Sigue el orden de izquierda a derecha.**
 - **Panel lateral izquierdo:** el formulario del paso activo.
@@ -79,6 +82,10 @@ Con cada simulación responderás preguntas como:
 - La rueda del ratón no cambia los campos numéricos ni los desplegables, para evitar cambios accidentales al desplazarte.
 
 ### Ratón en la vista 3D
+
+La Tabla 1 resume qué hace cada acción del ratón y del teclado.
+
+**Tabla 1:** Acciones del ratón y del teclado en la vista 3D.
 
 | Acción | Efecto |
 |---|---|
@@ -97,7 +104,9 @@ Si algo no está bien definido, aparece aquí. **Haz doble clic en un problema p
 
 ### Abrir un caso de ejemplo
 
-La forma más rápida de empezar es partir de un ejemplo. Ve a **Archivo › Ejemplos** y elige uno:
+La forma más rápida de empezar es partir de un ejemplo. Ve a **Archivo › Ejemplos** y elige uno de la Tabla 2:
+
+**Tabla 2:** Casos de ejemplo incluidos en SATURA.
 
 | Ejemplo | Qué muestra |
 |---|---|
@@ -117,7 +126,9 @@ Los mismos ficheros están en la carpeta `ejemplos` del programa y se pueden abr
 
 ## 4. Paso 1: Geometría
 
-Elige el **tipo de pieza**:
+Elige el **tipo de pieza** (Tabla 3):
+
+**Tabla 3:** Tipos de pieza del paso Geometría.
 
 | Tipo | Cuándo usarlo |
 |---|---|
@@ -141,7 +152,9 @@ El espesor no se define aquí, sino en Material.
 
 Tienes dos opciones:
 
-**Una sola preforma.** Elige una de las predefinidas o crea una propia:
+**Una sola preforma.** Elige una de las predefinidas (Tabla 4) o crea una propia:
+
+**Tabla 4:** Preformas predefinidas A–D.
 
 | Preforma | Nombre | φ | K11 [m²] | K22 [m²] | θ |
 |---|---|---|---|---|---|
@@ -158,9 +171,10 @@ Las preformas A–D están bloqueadas (solo se cambia el espesor). Para cambiar 
 
 **Laminado (varias láminas).** La pieza es un apilado de capas, de la cara del molde a la de la bolsa. En la tabla, cada fila es una capa con su **lámina**, su **giro θ** y el **número N** de láminas iguales. Hay botones para añadir, quitar, ordenar y simetrizar capas. Debajo se ven las propiedades equivalentes (espesor total, φ̄ y K̄).
 
-Las láminas se toman de la **base de datos de láminas**, que es tuya y común a todos tus casos. Al principio está vacía: crea láminas con **Nueva**. El caso guarda una copia de sus láminas, así que se abre igual en otro ordenador.
+Las láminas se toman de la **base de datos de láminas**, que es tuya y común a todos tus casos. Al principio está vacía: crea láminas con **Nueva**. El caso guarda una copia de sus láminas, así que se abre igual en otro ordenador. La Figura 2 muestra el editor de laminado.
 
-![Editor de laminado](../assets/capturas/laminado.png)
+![Figura 2: Editor de laminado](../assets/capturas/laminado.png)
+*Figura 2: Editor de laminado del ejemplo laminado, con las propiedades equivalentes*
 
 ### Resina
 
@@ -188,7 +202,7 @@ Elige el **tamaño de elemento** y pulsa **Mallar**. Al terminar verás el núme
 
 - Elementos más pequeños = resultado más preciso pero simulación más lenta. Si el tiempo estimado pasa de 5 min, el programa avisa.
 - La calidad ideal es próxima a 1. Los elementos muy alargados empeoran el resultado.
-- **Comprueba la convergencia:** repite la simulación con un tamaño de elemento menor (por ejemplo, la mitad). Si el tiempo de llenado cambia poco, la malla es suficiente. En un trabajo, indica qué malla has usado y por qué.
+- **Comprueba la convergencia:** repite la simulación con un tamaño de elemento menor (por ejemplo, la mitad). Si el tiempo de llenado cambia poco, la malla es suficiente.
 
 > Cualquier cambio que afecte a la malla (geometría, zonas, tamaño de elemento…) **borra la malla y los resultados**. El Registro te lo avisa.
 
@@ -214,6 +228,10 @@ Si mueves la entrada después de remallar, el programa avisa de que el refino es
 ## 9. Paso 6: Proceso y simulación
 
 ### Parámetros
+
+La Tabla 5 recoge los parámetros del paso Proceso.
+
+**Tabla 5:** Parámetros del paso Proceso y sus valores por defecto.
 
 | Parámetro | Qué significa | Valor por defecto |
 |---|---|---|
@@ -248,11 +266,16 @@ Pulsa **▶ Simular**. El programa valida el caso, malla si hace falta y simula.
 
 ## 10. Paso 7: Resultados
 
-![Resultados](../assets/capturas/resultados.png)
+La Figura 3 muestra el paso Resultados después de simular.
+
+![Figura 3: Resultados](../assets/capturas/resultados.png)
+*Figura 3: Paso Resultados: tiempo de llenado y último punto en llenarse*
 
 ### Lo primero: ¿por qué ha parado?
 
-El **motivo de parada** aparece destacado. Las posibilidades son:
+El **motivo de parada** aparece destacado. La Tabla 6 explica cada posibilidad:
+
+**Tabla 6:** Motivos de parada y cómo interpretarlos.
 
 | Motivo | Interpretación |
 |---|---|
@@ -299,9 +322,10 @@ Barre un parámetro (temperatura, presiones, η límite, espesor, radio de entra
 
 Por defecto, la temperatura va de 25 a 85 °C con 7 valores. Es un estudio clásico: al subir la temperatura la resina es menos viscosa y llena antes, pero también cura antes. Busca la temperatura que da el menor tiempo de llenado **sin que gelifique**.
 
-Al terminar, **Llenado en paralelo** muestra todas las piezas con el mismo reloj y la misma escala de colores: se ve cuál se llena antes y cuál se detiene. Arrastra con el ratón para girarlas todas a la vez.
+Al terminar, **Llenado en paralelo** muestra todas las piezas con el mismo reloj y la misma escala de colores: se ve cuál se llena antes y cuál se detiene. Arrastra con el ratón para girarlas todas a la vez (Figura 4).
 
-![Estudio paramétrico](../assets/capturas/comparacion.png)
+![Figura 4: Estudio paramétrico](../assets/capturas/comparacion.png)
+*Figura 4: Estudio paramétrico de temperatura con el llenado en paralelo*
 
 ### Comparar
 
@@ -309,7 +333,7 @@ Cada simulación de la sesión se añade a la lista. Marca las que quieras para 
 
 ---
 
-## 12. Guardar, exportar y entregar
+## 12. Guardar y exportar
 
 ### El fichero .satura
 
@@ -317,13 +341,17 @@ Un `.satura` contiene **todo**: parámetros, pieza importada (`.stp` o `.msh`), 
 
 - Antes de modificar un ejemplo, haz **Archivo › Guardar como…** con tu propio nombre.
 - **Vuelve a guardar después de simular** o de hacer un estudio: si no, los resultados no quedan en el fichero.
-- Para entregar un trabajo, **basta con el .satura**. El profesor podrá abrir tu caso y ver tus resultados sin volver a simular.
+- **Basta con el .satura** para abrir el caso en otro ordenador con sus resultados, sin volver a simular.
 
 ### Exportar
 
+La Tabla 7 indica para qué sirve cada formato.
+
+**Tabla 7:** Formatos de exportación.
+
 | Formato | Para qué |
 |---|---|
-| `.png` | La vista 3D o la gráfica visible, para la memoria |
+| `.png` | La vista 3D o la gráfica visible, para informes o presentaciones |
 | `.gif` | Animación del avance del frente |
 | `.csv` | Resumen, datos de las gráficas (**Descargar datos (.csv)…**), tablas del estudio y de Comparar |
 | `.vtu` | Resultados para abrir en ParaView |
@@ -341,9 +369,9 @@ Los CSV usan `;` como separador y **punto decimal**. Si tu Excel usa coma decima
 5. **Usa los puntos de vacío recomendados** (o colócalos tú) y **simula en modo Con puntos de vacío** para estimar el aire atrapado.
 6. **Comprueba la convergencia de malla**: repite con elementos más pequeños.
 7. **Estudia la sensibilidad** con un estudio paramétrico (temperatura, presión…) y compara alternativas de diseño (posición de la entrada, runner, race-tracking) con **Comparar**.
-8. **Guarda el .satura** y exporta las figuras y tablas que necesites para la memoria.
+8. **Guarda el .satura** y exporta las figuras y tablas que necesites.
 
-### Preguntas que debe responder tu análisis
+### Qué revisar en los resultados
 
 - ¿Se llena la pieza? Si no, ¿por qué ha parado?
 - ¿Cuál es el tiempo de llenado y cuánto margen hay hasta el gel o la η límite?
@@ -355,6 +383,10 @@ Los CSV usan `;` como separador y **punto decimal**. Si tu Excel usa coma decima
 ---
 
 ## 14. Problemas frecuentes
+
+Si algo no funciona, busca el síntoma en la Tabla 8.
+
+**Tabla 8:** Problemas frecuentes y su solución.
 
 | Problema | Solución |
 |---|---|
@@ -373,6 +405,10 @@ Los CSV usan `;` como separador y **punto decimal**. Si tu Excel usa coma decima
 ---
 
 ## 15. Glosario
+
+La Tabla 9 define los términos que aparecen en este manual.
+
+**Tabla 9:** Glosario.
 
 | Término | Significado |
 |---|---|

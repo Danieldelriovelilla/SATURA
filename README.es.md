@@ -71,7 +71,7 @@ No necesita Python ni instalación. El ejecutable no tiene certificado digital, 
 4. En **Proceso**, pulsa **▶ Simular**.
 5. Consulta los campos y las gráficas en **Resultados**.
 
-Consulta la [guía rápida](docs/guia_rapida.es.md), el [manual de uso](docs/manual.es.md) y los [ejemplos](ejemplos/README.md).
+Consulta la [guía rápida](docs/guia_rapida.es.md), el [manual de uso](docs/manual.es.md), los [casos de uso paso a paso](docs/casos_de_uso.es.md) y los [ejemplos](ejemplos/README.md).
 
 ## Modelo físico y numérico
 
