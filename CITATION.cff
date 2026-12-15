@@ -8,6 +8,7 @@ authors:
     given-names: "Daniel"
     orcid: "https://orcid.org/0000-0002-5999-157X"
     affiliation: "ETSIAE, Universidad Politécnica de Madrid"
+doi: "10.5281/zenodo.25230522"
 version: 0.10.1
 date-released: 2026-12-15
 url: "https://github.com/Danieldelriovelilla/SATURA"

@@ -6,6 +6,7 @@
   <a href="https://github.com/Danieldelriovelilla/SATURA/releases/latest"><img src="https://img.shields.io/badge/release-v0.10.1-0b6e8f" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/Windows-10%2F11%2064--bit-0078d4" alt="Windows 10/11 64-bit">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-orange" alt="PolyForm Noncommercial 1.0.0"></a>
+  <a href="https://doi.org/10.5281/zenodo.25230522"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25230522.svg" alt="DOI"></a>
 </p>
 
 <p align="center">English · <a href="README.es.md">Español</a></p>
@@ -114,7 +115,7 @@ These are the acceptance limits of specific test cases, not a guarantee of accur
 
 ## How to cite
 
-> del Río Velilla, D. (2026). *SATURA* (version listed in [CITATION.cff](CITATION.cff)) [Computer software]. https://github.com/Danieldelriovelilla/SATURA
+> del Río Velilla, D. (2026). *SATURA* (version listed in [CITATION.cff](CITATION.cff)) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25230522
 
 GitHub's **Cite this repository** button uses the same data.
 
