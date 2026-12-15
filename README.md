@@ -3,7 +3,7 @@
 <p align="center"><b>Resin infusion filling simulation for composite preforms</b></p>
 
 <p align="center">
-  <a href="https://github.com/Danieldelriovelilla/SATURA/releases/latest"><img src="https://img.shields.io/badge/release-v0.10.0-0b6e8f" alt="Latest release"></a>
+  <a href="https://github.com/Danieldelriovelilla/SATURA/releases/latest"><img src="https://img.shields.io/badge/release-v0.10.1-0b6e8f" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/Windows-10%2F11%2064--bit-0078d4" alt="Windows 10/11 64-bit">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-orange" alt="PolyForm Noncommercial 1.0.0"></a>
 </p>

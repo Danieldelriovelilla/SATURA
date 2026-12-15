@@ -2,6 +2,14 @@
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.10.1] - 2026-12-15
+
+The program is the same as in 0.10.0.
+
+### Added
+
+- SATURA now has a DOI on Zenodo, and `CITATION.cff` gives the author's ORCID, so it can be cited.
+
 ## [0.10.0] - 2026-12-01
 
 Cases saved with this version cannot be opened in earlier versions. Cases from earlier versions still open.

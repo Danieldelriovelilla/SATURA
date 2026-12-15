@@ -2,11 +2,20 @@ cff-version: 1.2.0
 message: "If you use SATURA, please cite it using these metadata."
 type: software
 title: "SATURA"
+abstract: "SATURA simulates resin infusion filling of composite preforms. It runs on Windows 10/11 64-bit."
 authors:
   - family-names: "del Río Velilla"
     given-names: "Daniel"
+    orcid: "https://orcid.org/0000-0002-5999-157X"
     affiliation: "ETSIAE, Universidad Politécnica de Madrid"
-version: 0.10.0
-date-released: 2026-12-01
+version: 0.10.1
+date-released: 2026-12-15
 url: "https://github.com/Danieldelriovelilla/SATURA"
+repository-code: "https://github.com/Danieldelriovelilla/SATURA"
 license: PolyForm-Noncommercial-1.0.0
+keywords:
+  - resin transfer moulding
+  - liquid composite moulding
+  - vacuum infusion
+  - composites
+  - simulation
