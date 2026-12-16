@@ -4,7 +4,7 @@ type: software
 title: "SATURA"
 abstract: "SATURA simulates resin infusion filling of composite preforms. It runs on Windows 10/11 64-bit."
 authors:
-  - family-names: "del Río Velilla"
+  - family-names: "del-Río-Velilla"
     given-names: "Daniel"
     orcid: "https://orcid.org/0000-0002-5999-157X"
     affiliation: "ETSIAE, Universidad Politécnica de Madrid"

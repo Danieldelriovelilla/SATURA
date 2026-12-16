@@ -115,11 +115,11 @@ Son los límites de aceptación de casos de prueba concretos. No garantizan esa 
 
 ## Cómo citar
 
-> del Río Velilla, D. (2026). *SATURA* (versión indicada en [CITATION.cff](CITATION.cff)) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25230522
+> del-Río-Velilla, D. (2026). *SATURA* (versión indicada en [CITATION.cff](CITATION.cff)) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25230522
 
 ```bibtex
 @software{delriovelilla_satura_2026,
-  author    = {del Río Velilla, Daniel},
+  author    = {del-Río-Velilla, Daniel},
   title     = {SATURA},
   year      = {2026},
   publisher = {Zenodo},
