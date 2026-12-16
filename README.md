@@ -132,7 +132,7 @@ GitHub's **Cite this repository** button uses the same data.
 
 ## License and contact
 
-**Author:** Daniel del Río Velilla, ETSIAE – Universidad Politécnica de Madrid.
+**Author:** Daniel del-Río-Velilla, ETSIAE – Universidad Politécnica de Madrid.
 
 Free for non-commercial use (education, research, personal). Commercial use requires a separate license. See [LICENSE](LICENSE) for the exact terms.
 
