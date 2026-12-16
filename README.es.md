@@ -117,6 +117,17 @@ Son los límites de aceptación de casos de prueba concretos. No garantizan esa 
 
 > del Río Velilla, D. (2026). *SATURA* (versión indicada en [CITATION.cff](CITATION.cff)) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25230522
 
+```bibtex
+@software{delriovelilla_satura_2026,
+  author    = {del Río Velilla, Daniel},
+  title     = {SATURA},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25230522},
+  url       = {https://doi.org/10.5281/zenodo.25230522}
+}
+```
+
 El botón **Cite this repository** de GitHub usa los mismos datos.
 
 ## Licencia y contacto

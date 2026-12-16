@@ -117,6 +117,17 @@ These are the acceptance limits of specific test cases, not a guarantee of accur
 
 > del Río Velilla, D. (2026). *SATURA* (version listed in [CITATION.cff](CITATION.cff)) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25230522
 
+```bibtex
+@software{delriovelilla_satura_2026,
+  author    = {del Río Velilla, Daniel},
+  title     = {SATURA},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25230522},
+  url       = {https://doi.org/10.5281/zenodo.25230522}
+}
+```
+
 GitHub's **Cite this repository** button uses the same data.
 
 ## License and contact
